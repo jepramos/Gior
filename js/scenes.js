@@ -25,6 +25,26 @@
     document.addEventListener("keydown", (e) => { if (e.key === "Escape") setMenu(false); });
   }
 
+  /* Analytics: record the clicks that matter (needs Google Analytics on the page) */
+  const where = (el) => el.closest(".fab") ? "floating_button" : el.closest(".site-header") ? "header"
+    : el.closest(".hero") ? "hero" : el.closest(".cta-band") ? "booking_section" : el.closest("#visit") ? "visit_section"
+    : el.closest(".site-footer") ? "footer" : "page";
+  const page = (location.pathname.split("/").pop() || "index.html").replace(".html", "") || "index";
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest("a");
+    if (!a || typeof window.gtag !== "function") return;
+    const href = a.getAttribute("href") || "";
+    if (a.hasAttribute("data-wa") || href.includes("wa.me")) {
+      gtag("event", "whatsapp_click", { page_name: page, link_location: where(a) });
+    } else if (href.includes("instagram.com") || href.includes("facebook.com")) {
+      gtag("event", "social_click", { network: href.includes("instagram") ? "instagram" : "facebook", page_name: page, link_location: where(a) });
+    } else if (href.includes("google.com/maps")) {
+      gtag("event", "map_click", { page_name: page, link_location: where(a) });
+    } else if (a.classList.contains("card")) {
+      gtag("event", "service_click", { service: href.replace(".html", ""), page_name: page });
+    }
+  });
+
   $$("[data-year]").forEach((e) => (e.textContent = new Date().getFullYear()));
 
   /* Header turns solid after the first scroll */
