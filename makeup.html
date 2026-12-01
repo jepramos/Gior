@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Makeup | Studio GioR</title>
+<meta name="description" content="Makeup at Studio GioR. Scroll to see bare skin become the finished look.">
+<meta name="theme-color" content="#050505">
+<link rel="icon" href="img/logo-mark.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="preload" href="fonts/cinzel-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="Studio GioR, home"><img src="img/logo-mark.png" alt="GioR" width="102" height="34"></a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="lashes.html">Lashes</a><a href="brows.html">Brows</a><a href="makeup.html" aria-current="page">Makeup</a><a href="lips.html">Lips</a>
+    <a class="btn btn--sm" data-wa data-service="an appointment" href="https://wa.me/12034177870?text=Campaign%3A%20WEBSITE%0AHi!">Book on WhatsApp</a>
+  </nav>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span></button>
+</header>
+<main>
+<section class="intro">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Studio GioR</a> / Makeup</p>
+    <h1>Makeup that <span class="metal">finishes the look</span></h1>
+    <p class="lede">From bare skin to the final result. Scroll to wipe from before to after.</p>
+  </div>
+</section>
+<section class="scene" id="makeupScene" aria-label="Makeup before and after, shown as you scroll">
+  <div class="scene__inner scene__inner--split">
+    <div class="steps" aria-live="polite">
+      <div class="step is-on"><p class="eyebrow">Before</p><h2>Bare skin</h2><p>A clean canvas with brows already shaped.</p></div>
+      <div class="step"><p class="eyebrow">In progress</p><h2>Face, eyes and lips</h2><p>Skin, eyes and lips come together layer by layer.</p></div>
+      <div class="step"><p class="eyebrow">After</p><h2 class="metal">The final look</h2><p>Polished, balanced and ready for the day.</p></div>
+    </div>
+    <div class="frame">
+      <div class="layer"><img src="img/makeup-before.jpg" alt="Face with no makeup"></div>
+      <div class="layer layer--after"><img src="img/makeup-after.jpg" alt="The same client with finished makeup"></div>
+      <span class="divider"></span>
+    </div>
+  </div>
+  <div class="hint" aria-hidden="true">Scroll</div>
+</section>
+<section class="section cta-band">
+  <div class="wrap" style="display:grid;justify-items:center;gap:22px">
+    <h2 class="rv">Ready for <span class="metal">your makeup</span>?</h2>
+    <p class="lede rv" style="text-align:center">Send a message and we will find a time that suits you.</p>
+    <a class="btn rv" data-wa data-service="makeup" href="https://wa.me/12034177870?text=Campaign%3A%20WEBSITE%0AHi!">Book on WhatsApp</a>
+  </div>
+</section>
+</main>
+<nav class="more" aria-label="More services"><a href="lashes.html"><span>Next to explore</span><strong>Lash extensions</strong></a><a href="brows.html"><span>Next to explore</span><strong>Eyebrows</strong></a><a href="lips.html"><span>Next to explore</span><strong>Lip micropigmentation</strong></a></nav>
+<a class="btn btn--sm fab" data-wa data-service="makeup" href="https://wa.me/12034177870?text=Campaign%3A%20WEBSITE%0AHi!">Book on WhatsApp</a>
+<footer class="site-footer">
+  <div class="wrap">
+    <img src="img/logo-full.png" alt="Studio GioR, Giovana Ramos" width="134" height="64">
+    <ul aria-label="Services">
+      <li><a href="lashes.html">Lashes</a></li><li><a href="brows.html">Brows</a></li><li><a href="makeup.html">Makeup</a></li><li><a href="lips.html">Lips</a></li>
+    </ul>
+    <ul aria-label="Contact">
+      <li><a href="https://www.google.com/maps/search/?api=1&query=18%20Great%20Plan%20Rd%2C%20Danbury%2C%20CT">18 Great Plan Rd, Danbury, CT</a></li>
+      <li><a data-wa href="https://wa.me/12034177870?text=Campaign%3A%20WEBSITE%0AHi!">WhatsApp</a></li>
+      <li><a href="https://www.instagram.com/gior.studio/">Instagram</a></li>
+      <li><a href="https://www.facebook.com/GioRstudio">Facebook</a></li>
+    </ul>
+    <small>&copy; <span data-year>2026</span> Studio GioR &middot; Giovana Ramos</small>
+  </div>
+</footer>
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/scenes.js"></script>
+</body>
+</html>
