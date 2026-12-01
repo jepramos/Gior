@@ -204,7 +204,7 @@ p{text-wrap:pretty}
   .gallery figure:last-child:nth-child(odd){grid-column:1/-1;aspect-ratio:16/10}
   .more{grid-template-columns:1fr}
   .visit{grid-template-columns:1fr}
-  .frame--brow{width:100%}
+  .frame--brow{width:100%;height:auto}
   .gallery .ba{grid-template-columns:1fr}
   .more a{border-left:0;border-top:1px solid var(--line)}
   .more a:first-child{border-top:0}
