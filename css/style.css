@@ -201,7 +201,7 @@ p{text-wrap:pretty}
   .frame--wide .layer img{object-position:50% 50%}
   .lash__media{width:100%}
   .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .gallery figure:last-child:nth-child(odd){grid-column:1/-1;aspect-ratio:16/10}
+  .gallery figure:not(.ba):last-child:nth-child(odd){grid-column:1/-1;aspect-ratio:16/10}
   .more{grid-template-columns:1fr}
   .visit{grid-template-columns:1fr}
   .frame--brow{width:100%;height:auto}
