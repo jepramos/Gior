@@ -232,3 +232,16 @@ p{text-wrap:pretty}
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
 }
+
+/* Privacy, Terms and Text messages pages: plain reading text */
+.legal{padding-bottom:clamp(56px,9vw,110px)}
+.legal .wrap>*{max-width:760px}
+.legal h2{font-size:clamp(1.15rem,2.2vw,1.5rem);margin:2.2em 0 .6em}
+.legal p,.legal li{color:var(--muted)}
+.legal p{margin:0 0 1em}
+.legal ul{margin:0 0 1em;padding-left:1.2em;display:grid;gap:.35em}
+.legal strong{color:var(--cream);font-weight:500}
+.legal a{text-decoration:underline;text-underline-offset:3px}
+.legal blockquote{margin:0 0 1em;padding:14px 18px;border-left:2px solid var(--taupe);color:var(--cream)}
+.site-footer small a{text-decoration:underline;text-underline-offset:2px}
+.site-footer small a:hover{color:var(--cream)}
